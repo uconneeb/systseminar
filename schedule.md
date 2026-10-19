@@ -55,7 +55,9 @@ LM Baraf, JY Hung, and PF Cowman. 2025. [Phylogenomics of marine angelfishes: di
 
 ### Friday, October 23, 2026
 
-Netanya
+Netanya will weave a tale for us this week that will hopefully balloon into a great discussion!
+
+G Kim, EH Choi, and UW Hwang. 2025. [Three distinct genetic lineages of _Trichonephila clavata_ based on mitochondrial COI and genome-wide SNPs on the Korean Peninsula.](https://doi.org/10.1038/s41598-025-25890-9) Scientific Reports 15:41911. DOI: 10.1038/s41598-025-25890-9.
 
 ### Friday, October 30, 2026
 
@@ -63,7 +65,9 @@ Chris
 
 ### Friday, November 6, 2026
 
-(looking for a volunteer)
+Henry
+
+TJ Widhelm, F Grewe, J-P Huang, JA Mercado-Díaz, B Goffinet, R Lücking, B Moncada, R Mason-Gamer, and HT Lumbsch. 2019.[ Multiple historical processes obscure phylogenetic relationships in a taxonomically difficult group (Lobariaceae, Ascomycota).](https://doi.org/10.1038/s41598-019-45455-x) Scientific Reports 9:8968. DOI: 10.1038/s41598-019-45455-x
 
 ### Friday, November 13, 2026
 

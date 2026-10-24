@@ -61,7 +61,10 @@ G Kim, EH Choi, and UW Hwang. 2025. [Three distinct genetic lineages of _Trichon
 
 ### Friday, October 30, 2026
 
-Chris 
+Chris has "converged" on this paper, which "categorically" shows how to identify genes associated with traits using relative rates of evolution along phylogenies:
+
+R Redlich, A Kowalczyk, M Tene, HH Sestili, K Foley, E Saputra, N Clark, M Chikina, WK Meyer, and AR Pfenning. 2024. [RERconverge expansion: using relative evolutionary rates to study complex categorical trait evolution.](https://doi.org/10.1093/molbev/msae210) Molecular Biology and Evolution 41(11):msae210. DOI: 10.1093/molbev/msae210
+
 
 ### Friday, November 6, 2026
 

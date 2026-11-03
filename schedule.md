@@ -68,13 +68,15 @@ R Redlich, A Kowalczyk, M Tene, HH Sestili, K Foley, E Saputra, N Clark, M Chiki
 
 ### Friday, November 6, 2026
 
-Henry
+Henry will resolve all incongruence uncovered by this target-capture study of lichens:
 
 TJ Widhelm, F Grewe, J-P Huang, JA Mercado-Díaz, B Goffinet, R Lücking, B Moncada, R Mason-Gamer, and HT Lumbsch. 2019.[ Multiple historical processes obscure phylogenetic relationships in a taxonomically difficult group (Lobariaceae, Ascomycota).](https://doi.org/10.1038/s41598-019-45455-x) Scientific Reports 9:8968. DOI: 10.1038/s41598-019-45455-x
 
 ### Friday, November 13, 2026
 
-Crystal
+Crystal will be our host for a discussion of phylogenetic ancestral state reconstruction of a bacterial plant pathegen's preferences:
+
+AK Kahn and RPP Almeida. 2022. [Phylogenetics of historical host switches in a bacterial plant pathogen.](https://doi.org/10.1128/aem.02356-21) Applied and Environmental Microbiology 88(7):e02356-21.  DOI:10.1128/aem.02356-21
 
 ### Friday, November 20, 2026
 

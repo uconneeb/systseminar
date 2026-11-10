@@ -74,7 +74,7 @@ TJ Widhelm, F Grewe, J-P Huang, JA Mercado-Díaz, B Goffinet, R Lücking, B Monc
 
 ### Friday, November 13, 2026
 
-Crystal will be our host for a discussion of phylogenetic ancestral state reconstruction of a bacterial plant pathegen's preferences:
+Crystal will be our host for a Friday the 13th discussion of a scary (to plants) disease-causing bacterium:
 
 AK Kahn and RPP Almeida. 2022. [Phylogenetics of historical host switches in a bacterial plant pathogen.](https://doi.org/10.1128/aem.02356-21) Applied and Environmental Microbiology 88(7):e02356-21.  DOI:10.1128/aem.02356-21
 
@@ -92,5 +92,7 @@ THANKSGIVING BREAK
 
 ### Friday, December 11, 2026
 
-(looking for a volunteer)
+Javi will lead us in discussing this very fishy paper on the role of skull modularity in an adaptive radiation:
 
+KM Evans, E Duarte-Ribeiro, HW Chan, M Friedman, ML Habegger, W Ludt, T Clardy, and R Betancur. 2026. [Selection, constraints, and contingency drive mosaic patterns of evolution during the carangarian
+adaptive radiation.](https://doi.org/10.1126/sciadv.aeh7825) Science Advances 12(37):eaeh7825. DOI: 10.1126/sciadv.aeh7825

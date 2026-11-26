@@ -80,7 +80,7 @@ AK Kahn and RPP Almeida. 2022. [Phylogenetics of historical host switches in a b
 
 ### Friday, November 20, 2026
 
-(looking for a volunteer)
+No one volunteered, so let's just use the hour to learn what everyone is up to! Graduate students will each give a brief (5-7 minute) description of the research they are engaged in.
 
 ### Friday, November 27, 2026
 
@@ -88,7 +88,9 @@ THANKSGIVING BREAK
 
 ### Friday, December 4, 2026
 
-(looking for a volunteer)
+For our penultimate Systematics Seminar for Fall, 2026, Crystal will help us delimit what is known about species of the cyanobacterium _Nostoc_ in this paper exploring ancient adaptive radiations:
+
+CJ Pardo-De la Hoz, DL Haughland, D Thauvette, S Toni, S Goyette, W White, ID Medeiros, L Cornet, P Dvořák, D Garfias-Gallegos, J Miadlikowska, N Magain, and F Lutzoni. 2025. [Rapid radiations outweigh reticulations during the evolution of a 750-million-year-old lineage of cyanobacteria.](https://doi.org/10.1093/molbev/msaf244) Molecular Biology and Evolution 42:1–17. DOI:10.1093/molbev/msaf244
 
 ### Friday, December 11, 2026
 
